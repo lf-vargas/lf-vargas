@@ -1,42 +1,43 @@
-# 👋 Hi, I'm Luiz Felipe
-I work with data analysis focused on transforming business data into strategic insights.
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="imagens/topo-escuro-celular.svg">
+  <source media="(max-width: 767px)" srcset="imagens/topo-claro-celular.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/topo-escuro.svg">
+  <img src="imagens/topo-claro.svg" width="100%" alt="Luiz Felipe Vargas. Transformo dados comerciais em decisões mais claras. Cena de jogo em pixels: um astronauta corre e salta pelas colunas de um gráfico, com um planeta e uma cidade futurista ao fundo.">
+</picture>
 
----
+## Sobre mim
 
-## 🚀 Skills
+Sou analista de inteligência comercial no Rio de Janeiro. Uso dados para entender o negócio e apoiar decisões.
 
-**Languages**
-- SQL
-- Python
+Trabalho com Excel avançado, consultas em SQL e painéis em Power BI. Com Python, uso Pandas e Jupyter para analisar dados.
 
-**Data & BI**
-- Power BI
-- Excel
-- Pandas
-- Data Visualization
+## Ferramentas
 
-**Tools**
-- Git
-- GitHub
-- Jupyter Notebook
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="imagens/ferramentas-escuro-celular.svg">
+  <source media="(max-width: 767px)" srcset="imagens/ferramentas-claro-celular.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/ferramentas-escuro.svg">
+  <img src="imagens/ferramentas-claro.svg" width="100%" alt="Ferramentas: Excel, SQL, Power BI, Python, Pandas, Jupyter, Git e GitHub.">
+</picture>
 
----
+## Projetos
 
-## 📊 Featured Projects
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="imagens/em-construcao-escuro-celular.svg">
+  <source media="(max-width: 767px)" srcset="imagens/em-construcao-claro-celular.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="imagens/em-construcao-escuro.svg">
+  <img src="imagens/em-construcao-claro.svg" width="100%" alt="Em construção: novos projetos a caminho.">
+</picture>
 
-🔹 Sales Analysis Dashboard  
-SQL + Power BI dashboard analyzing sales performance.
+<details>
+<summary>English version</summary>
 
----
+### About me
 
-## 📫 Connect with me
+I'm a commercial intelligence analyst based in Rio de Janeiro. I use data to understand the business and support decisions.
 
-LinkedIn  
-www.linkedin.com/in/luizfelipevargas
+I work with advanced Excel, SQL queries and Power BI dashboards. In Python, I use Pandas and Jupyter for data analysis.
 
-GitHub  
-github.com/lf-vargas
+New projects are under construction.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+</details>
